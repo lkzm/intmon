@@ -1,0 +1,42 @@
+{% extends "objects/base.html" %}
+{% load static %}
+
+
+{% block content %}
+
+
+{% if list %}
+    <div class="table-wrapper">
+										<table>
+											<thead>
+												<tr>
+													<th>Project</th>
+													<th>Time</th>
+													<th>Alarm</th>
+												</tr>
+											</thead>
+											<tbody>
+
+
+
+
+{% for x in list %}
+    <tr>
+													<td><a href="/project-{{ x.project.pk }}">{{ project.name }}</a></td>
+													<td>{{ x.alarm.time }}</td>
+													<td><a href="{{ x.alarm.url }}">{{ x.alarm.type }}</a></td>
+    </tr>
+
+    {% endfor %}
+    </tbody>
+    <tfoot>
+												<tr>
+													<td colspan="2"></td>
+													<td>100.00</td>
+												</tr>
+											</tfoot>
+    </table>
+    </div>
+{% endif %}
+
+{% endblock %}

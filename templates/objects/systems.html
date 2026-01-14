@@ -1,0 +1,15 @@
+{% extends "objects/base.html" %}
+{% load static %}
+
+
+{% block content %}
+
+
+{% if systems %}
+<ul>
+{% for system in systems %}
+    <li><p><a href="/system-{{ system.id }}">{{ system.name }}</a> <a href="/populate-{{ system.id }}">Update</a></p></li>
+    {% endfor %}
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends "objects/base.html" %}
+{% load static %}
+
+
+{% block content %}
+
+
+{% if projects.all %}
+<ul>
+{% for project in projects.all %}
+    <li><p><a href='/project-{{ project.id }}/'>{{ project.name }}</a></p></li>
+    {% endfor %}
+{% endif %}
+
+{% endblock %}

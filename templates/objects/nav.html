@@ -1,0 +1,23 @@
+{% load static %}
+
+<head>
+        <link rel="stylesheet" href="{% static 'css/base.css' %}">
+</head>
+
+<header id="header">
+
+
+
+
+    <nav>
+    <ul>
+        <li><a href="{% url "home" %}">Home</a></li>
+        <li><a href="{% url "systems" %}">Systems</a></li>
+        <li><a href="{% url "projects" %}">Projects</a></li>
+        <li><a href="{% url "alarms" %}">Alarms</a></li>
+    </ul>
+    </nav>
+
+
+
+</header>

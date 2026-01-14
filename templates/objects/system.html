@@ -1,0 +1,28 @@
+{% extends "objects/base.html" %}
+{% load static %}
+
+
+{% block content %}
+{{ name }}
+    {{ api_base }}
+    {{ proj_base }}
+
+{% if functions %}
+<ul>
+{% for function in functions %}
+
+
+
+
+<a href="/function?{{ func.id }}/">{{ function.name }}</a>
+{% endfor %}
+</ul>
+{% endif %}
+
+
+
+
+
+
+
+{% endblock %}

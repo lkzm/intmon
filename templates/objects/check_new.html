@@ -1,0 +1,57 @@
+{% extends "objects/base.html" %}
+{% load static %}
+
+
+{% block content %}
+{% if old %}
+<div class="table-wrapper">
+										<table>
+											<thead>
+												<tr>
+													<th>Old</th>
+													<th>New</th>
+
+												</tr>
+											</thead>
+											<tbody>
+                                            <tr><td><table><thead>
+                                            <tr>
+                                                <th>Name</th>
+                                                <th>Status</th>
+                                            </tr>
+                                            <tbody>
+{% for x in old %}
+<tr>
+    <td><p><a href="/project-{{ x.id }}/">{{ x.name }}</a></p></td>
+    <td><p><a href="{{ x.url }}">{{ x.status }}</a></p></td>
+</tr>
+{% endfor %}
+                                            </tbody>
+</table>
+                                            </td>
+{% endif %}
+<td>
+{% if nn %}
+No new projects
+{% else %}
+    <table><thead>
+                                            <tr>
+                                                <th>Name</th>
+                                                <th>Status</th>
+                                            </tr>
+                                            <tbody>
+    {{ new.id }}    <tr>
+    <td><p><a href="/project-/">x.name</a></p></td>
+    <td><p><a href="{">x.status</a></p></td>
+</tr>
+
+
+
+
+    </tbody>
+</table>
+
+
+{% endif %}
+</td></tr></tbody></table>
+{% endblock %}

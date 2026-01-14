@@ -1,0 +1,21 @@
+{% extends "objects/base.html" %}
+{% load static %}
+
+
+{% block content %}
+
+<ul>
+
+    <li><h2><a href="/project-{{ project.pk }}"{{ project.name }}</h2></li>
+
+        <ul>
+            <li><p><a href="{{url}}">{{ time }} </a></p></li>
+            <li><p><a href="{{url}}">{{ type }} </a></p></li>
+            <li><p>{{ details }}</p></li>
+        </ul>
+    </ul>
+
+
+
+
+{% endblock %}

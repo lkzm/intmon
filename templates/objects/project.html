@@ -1,0 +1,20 @@
+{% extends "objects/base.html" %}
+{% load static %}
+
+
+{% block content %}
+
+<ul>
+
+    <li>{{ name }}</li>
+
+        <ul>
+            <li><p><a href="/system-{{ system.id }}">{{ system.name }} </a></p></li>
+            <li><p><a href="{{ url }}">{{ status }}</a></p></li>
+        </ul>
+    </ul>
+
+
+
+
+{% endblock %}
